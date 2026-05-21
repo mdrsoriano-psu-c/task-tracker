@@ -1,1 +1,1 @@
-My tast tracker ganyan for elec 1
+My tast tracker for elec 1
